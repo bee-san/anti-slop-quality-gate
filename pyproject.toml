@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anti-slop-quality-gate"
+version = "0.1.0"
+description = "A fail-closed local quality gate for generated code"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Autumn (Bee) Skerritt"}]
+keywords = ["quality-gate", "code-generation", "testing", "static-analysis"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+
+[project.urls]
+Homepage = "https://github.com/bee-san/anti-slop-quality-gate"
+Issues = "https://github.com/bee-san/anti-slop-quality-gate/issues"
+
+[project.scripts]
+anti-slop = "antislop_quality_gate:main"
+
+[tool.setuptools]
+py-modules = ["antislop_quality_gate"]
