@@ -6,7 +6,7 @@
 
 [![Tests](https://github.com/bee-san/anti-slop-quality-gate/actions/workflows/tests.yml/badge.svg)](https://github.com/bee-san/anti-slop-quality-gate/actions/workflows/tests.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
-[![MIT License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+[![MIT License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://characterdictionary.tokyo/discord)
 
 [Install](#install) · [What it checks](#what-it-checks) · [CI usage](#ci-usage) · [Contributing](CONTRIBUTING.md)
 
